@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="lt"><head><meta charset="utf-8"><title>Ecolla</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://uzmstvcxkhmtkckqzqvo.supabase.co wss://uzmstvcxkhmtkckqzqvo.supabase.co; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'self'">
+<meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme:light)"><meta name="theme-color" content="#0f1716" media="(prefers-color-scheme:dark)">
+<meta name="apple-mobile-web-app-title" content="Ecolla"><link rel="apple-touch-icon" href="icons/icon-180.png"><link rel="icon" href="icons/icon-192.png"><link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="vendor/fonts.css"><link rel="stylesheet" href="app.css"></head><body class="locked">
+<nav id="side"><div class="brand"><svg viewBox="0 0 40 40" width="38" height="38" aria-hidden="true"><path d="M20 20 8 9M20 20l13-6M20 20l-6 13M20 20l11 11" stroke="#9fd8cf" stroke-width="2.5"/><circle cx="20" cy="20" r="7" fill="#ff6b45"/><circle cx="8" cy="9" r="4" fill="#fff"/><circle cx="33" cy="14" r="5" fill="#9fd8cf"/><circle cx="14" cy="33" r="4.5" fill="#9fd8cf"/><circle cx="31" cy="31" r="3.5" fill="#fff"/></svg><div><b>Ecolla</b><span>Asmeninis asistentas</span></div></div><div id="menu"></div><p id="save">Jungiamasi…</p></nav>
+<div id="shade"></div>
+<main id="main" tabindex="-1"><p class="empty">Kraunami jūsų duomenys…</p></main>
+<aside id="chat" hidden aria-label="Asistentas"><header><b>Asistentas</b><button class="ic" data-a="chat" aria-label="Uždaryti"><i class="icon-x"></i></button></header><div id="msgs"></div><form id="ask"><textarea id="q" rows="2" placeholder="Pvz., atidaryk tikslų kanbaną" aria-label="Žinutė asistentui"></textarea><div><button type="button" class="ic" id="mic" hidden aria-label="Kalbėti"><i class="icon-mic"></i></button><button class="pri" id="send">Siųsti</button></div></form></aside>
+<button id="fab" class="pri" data-a="chat"><i class="icon-sparkles"></i> Asistentas</button>
+<div id="tabs"></div>
+<dialog id="dlg"></dialog><div id="toast" role="status" hidden></div>
+<script src="vendor/supabase.js"></script><script src="config.js"></script><script src="cloud.js"></script><script src="app.js"></script></body></html>
