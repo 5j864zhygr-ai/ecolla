@@ -45,3 +45,4 @@ dialog{border:0;border-radius:16px;background:var(--card);color:var(--ink);paddi
 .rem{border:0;padding:0;margin:0}.rem:disabled{opacity:.5}.rem .row>input[type=time],.rem .row>select{width:118px;flex:none}label.t{display:block;padding-top:4px}
 .login{max-width:360px;margin:8vh auto;width:100%}.login label{display:block;margin:0 0 12px;font-weight:600;font-size:14px}.login input{margin-top:4px;font-weight:400;font-size:16px}.login .pri{width:100%;min-height:48px}.locked #side,.locked #tabs,.locked #fab{display:none}
 @media(max-width:900px){#fab{bottom:calc(72px + env(safe-area-inset-bottom,0px))}}
+.login .link{display:block;margin:10px auto 0;min-height:44px}
